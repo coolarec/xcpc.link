@@ -171,6 +171,12 @@
           "websiteUrl": "https://judge.yosupo.jp/",
           "websiteTitle": "Library Checker",
           "websiteDescription": "用于验证算法模板正确性的标准题库。"
+        },
+        {
+          "avatarUrl": "/assets/icons/raw-githubusercontent-com-ceeac38434.svg",
+          "websiteUrl": "http://icpcworkbench.qd.je/",
+          "websiteTitle": "ICPC Workbench",
+          "websiteDescription": "开源、本地优先的 ICPC 备赛工作台：同步多平台刷题记录，提供弱项分析、AI 训练计划、200 节算法模板课程与日历打卡。"
         }
       ]
     },
