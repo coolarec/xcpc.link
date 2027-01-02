@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-labelledby="title">
-  <title id="title">ICPC Asia EC Info</title>
+  <title id="title">ICPC Asia EC &amp; CCPC Info</title>
   <rect width="64" height="64" fill="#1f3d33"/>
-  <g transform="translate(32.5 33.5) scale(1.12) translate(-32.5 -33.5)">
-    <g fill="#ffffff">
-      <rect x="12" y="18" width="5" height="26"/>
-      <rect x="12" y="18" width="15" height="5"/>
-      <rect x="12" y="28.5" width="11" height="5"/>
-      <rect x="12" y="39" width="15" height="5"/>
-    </g>
-    <path d="M 48.4 24.2 A 10 10 0 1 0 48.4 39.8" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
-    <rect x="23" y="49" width="18" height="3" rx="1.5" fill="#e0a458"/>
+  <g transform="translate(32 32) scale(1.12) translate(-32 -32)">
+    <rect x="9.65" y="20.5" width="5" height="23" rx="1.8" fill="#ffffff"/>
+    <rect x="22.8" y="23.5" width="4.6" height="17" rx="2.3" fill="#e0a458"/>
+    <rect x="17.6" y="29.7" width="15" height="4.6" rx="2.3" fill="#e0a458"/>
+    <path d="M 51.85 25.57 A 8.4 8.4 0 1 0 51.85 38.43" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
   </g>
 </svg>
